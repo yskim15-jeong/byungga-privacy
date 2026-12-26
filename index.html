@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>병가 개인정보 처리방침</title>
+<style>
+  :root { --bg:#fbfaf6; --fg:#1f2a44; --sub:#5b6478; --line:#e3e0d6; --accent:#1f3a6e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#141821; --fg:#e8ebf2; --sub:#a9b1c2; --line:#2c3342; --accent:#9fb8ec; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.7 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:1.6em; line-height:1.3; margin:0 0 6px; color:var(--accent); }
+  .meta { color:var(--sub); font-size:.92em; margin-bottom:28px; }
+  h2 { font-size:1.15em; margin:34px 0 10px; padding-top:14px; border-top:1px solid var(--line); }
+  table { width:100%; border-collapse:collapse; margin:10px 0; font-size:.93em; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:rgba(31,58,110,.07); }
+  ul { padding-left:1.2em; }
+  @media (max-width:560px) {
+    table, thead, tbody, tr, th, td { display:block; }
+    thead { display:none; }
+    tr { border:1px solid var(--line); margin-bottom:10px; }
+    td { border:none; border-bottom:1px solid var(--line); }
+    td::before { content:attr(data-h); display:block; font-weight:600; color:var(--sub); font-size:.85em; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>병가 개인정보 처리방침</h1>
+<div class="meta">시행일 2026년 12월 26일</div>
+
+<p>「병가」(이하 「앱」)는 개인정보 보호법에 따라 이용자의 개인정보를 보호하고, 관련 고충을 빠르게 처리하기 위해 다음과 같이 처리방침을 둡니다.</p>
+
+<h2>1. 처리하는 개인정보와 목적</h2>
+<p>앱은 회원가입 · 로그인이 없고, 이름 · 전화번호 · 이메일 같은 계정 정보를 모으지 않습니다.</p>
+<table>
+<thead><tr><th>구분</th><th>항목</th><th>어디에</th><th>목적</th></tr></thead>
+<tbody>
+<tr><td data-h="구분">기본 기록</td><td data-h="항목">병원 일정 · 약 이름 · 약 시간 · 먹은 기록 · 알레르기 · 물어볼 것 · 증상 기록 · 보호자 이름과 번호 · 내가 정한 이름</td><td data-h="어디에"><b>이용자 휴대폰 안에만</b> 저장</td><td data-h="목적">일정 · 복약 알림</td></tr>
+<tr><td data-h="구분">약봉투 · 예약증 사진</td><td data-h="항목">사진 속 글자</td><td data-h="어디에">휴대폰 안에서 글자만 읽고, 사진은 저장 · 전송하지 않음</td><td data-h="목적">일정 · 약 입력</td></tr>
+<tr><td data-h="구분">병원 찾기</td><td data-h="항목">검색한 병원 이름</td><td data-h="어디에">건강보험심사평가원 병원 정보 서비스(공공데이터포털)에 보냄 · 앱 안 목록에 없을 때만</td><td data-h="목적">병원 이름 · 주소 찾기</td></tr>
+<tr><td data-h="구분">가족 실시간 공유<br>(선택 · 별도 동의)</td><td data-h="항목">보호자와 나누기에서 고른 것 — 약 이름 · 약 시간 · 먹었는지(오늘 · 어제), 다가오는 병원 일정 · 수술 날짜, 보호자 앱에 보일 이름, 익명 기기 번호, 알림용 푸시 토큰</td><td data-h="어디에">Google Firebase (서울 리전)</td><td data-h="목적">보호자가 실시간으로 보고, 약 기록이 없으면 보호자에게 알림</td></tr>
+</tbody>
+</table>
+
+<h2>2. 민감정보(건강정보)</h2>
+<p>약 · 병원 일정은 건강에 관한 정보(민감정보, 개인정보 보호법 제23조)입니다.</p>
+<ul>
+<li>휴대폰 안 기록은 앱 밖으로 나가지 않습니다.</li>
+<li>가족 실시간 공유는 <b>켜는 순간 따로 동의</b>를 받습니다. 동의하지 않아도 앱의 다른 기능은 모두 쓸 수 있습니다.</li>
+</ul>
+
+<h2>3. 보관 기간과 파기</h2>
+<ul>
+<li>휴대폰 안 기록: 이용자가 「모든 기록 지우기」를 누르거나 앱을 지우면 바로 사라집니다.</li>
+<li>가족 실시간 공유 서버 기록: 공유를 끄거나 「모든 기록 지우기」를 누르면 바로 지웁니다. 날마다의 복약 기록은 오늘 · 어제 것만 둡니다.</li>
+</ul>
+
+<h2>4. 처리 위탁 · 국외 이전</h2>
+<table>
+<thead><tr><th>받는 곳</th><th>맡기는 일</th><th>서버 위치</th></tr></thead>
+<tbody>
+<tr><td data-h="받는 곳">Google LLC (Firebase)</td><td data-h="맡기는 일">가족 실시간 공유 저장 · 익명 인증 · 보호자 알림 보내기</td><td data-h="서버 위치">대한민국(서울)</td></tr>
+<tr><td data-h="받는 곳">650 Industries, Inc. (Expo 푸시 알림 서비스)</td><td data-h="맡기는 일">보호자 휴대폰으로 알림 전달 — 알림용 푸시 토큰과 알림 문구(보호자 앱에 보일 이름 · 약 시간)만 지나감, 약 이름은 보내지 않음</td><td data-h="서버 위치">미국 (알림을 보낼 때마다 전송 · 전달 뒤 보관하지 않음)</td></tr>
+</tbody>
+</table>
+<p>Expo 푸시 알림은 가족 실시간 공유를 켠 경우에만 쓰이며, 공유를 켤 때 받는 동의에 이 국외 전송이 포함됩니다. 공유를 끄면 더는 보내지 않습니다.</p>
+
+<h2>5. 제3자 제공</h2>
+<p>앱은 이용자의 개인정보를 제3자에게 제공하지 않습니다. 보호자에게 가는 문자 · 카톡은 이용자가 직접 「보내기」를 눌러 이용자의 휴대폰에서 보냅니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<p>이용자는 앱 안에서 언제든 기록을 보고 · 고치고 · 지울 수 있고, 가족 공유 동의를 거둘 수 있습니다(공유 끄기). 서버 기록에 대한 열람 · 삭제 요청은 아래 연락처로 할 수 있습니다.</p>
+
+<h2>7. 앱이 쓰는 권한</h2>
+<table>
+<thead><tr><th>권한</th><th>왜</th><th>안 켜면</th></tr></thead>
+<tbody>
+<tr><td data-h="권한">알림 · 정확한 알람</td><td data-h="왜">약 시간 · 병원 날짜 알림</td><td data-h="안 켜면">알림만 안 옴</td></tr>
+<tr><td data-h="권한">카메라 · 사진</td><td data-h="왜">약봉투 · 예약증 글자 읽기</td><td data-h="안 켜면">손으로 넣기</td></tr>
+<tr><td data-h="권한">인터넷</td><td data-h="왜">병원 찾기 · 가족 실시간 공유</td><td data-h="안 켜면">앱 안 병원 목록만</td></tr>
+</tbody>
+</table>
+<p>마이크 · 위치 · 연락처 권한은 쓰지 않습니다.</p>
+
+<h2>8. 아동</h2>
+<p>만 14세 미만 아동도 앱을 쓸 수 있습니다. 휴대폰 안 기록은 앱 밖으로 나가지 않습니다.</p>
+<ul>
+<li>만 14세 미만 아동의 기록을 가족 실시간 공유로 나누려면 <b>부모님 등 법정대리인의 동의</b>가 필요합니다(개인정보 보호법 제22조의2). 공유를 켤 때 법정대리인이 직접 동의합니다.</li>
+<li>법정대리인 동의 없이 만 14세 미만 아동의 정보가 서버에 저장된 것을 알게 되면 바로 지웁니다.</li>
+<li>법정대리인은 언제든 아동의 공유 기록을 보거나 지우도록 요청하고, 동의를 거둘 수 있습니다.</li>
+</ul>
+
+<h2>9. 개인정보 보호책임자 · 연락처</h2>
+<ul>
+<li>책임자: 김연선 (병가 개발자)</li>
+<li>연락처: byungga.app@gmail.com</li>
+</ul>
+<p>개인정보 침해 신고 · 상담은 개인정보침해신고센터(privacy.kisa.or.kr · 국번 없이 118), 개인정보분쟁조정위원회(kopico.go.kr · 1833-6972)에도 할 수 있습니다.</p>
+
+<h2>10. 바뀔 때</h2>
+<p>처리방침이 바뀌면 시행 7일 전에 앱 안과 이 페이지에서 알립니다.</p>
+<ul><li>시행일: 2026년 12월 26일</li></ul>
+</main>
+</body>
+</html>
